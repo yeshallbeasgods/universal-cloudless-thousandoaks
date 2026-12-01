@@ -1,0 +1,63 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/data/2.5/weather",
+    "params": {
+      "q": "London",
+      "units": "imperial",
+      "appid": "***"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "coord": {
+        "lon": -0.1257,
+        "lat": 51.5085
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10n"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 51.67,
+        "feels_like": 50.81,
+        "temp_min": 50.5,
+        "temp_max": 52.54,
+        "pressure": 1019,
+        "humidity": 91,
+        "sea_level": 1019,
+        "grnd_level": 1017
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 18.12,
+        "deg": 207,
+        "gust": 33.11
+      },
+      "rain": {
+        "1h": 0.16
+      },
+      "clouds": {
+        "all": 100
+      },
+      "dt": 1796083619,
+      "sys": {
+        "type": 2,
+        "id": 2075535,
+        "country": "GB",
+        "sunrise": 1796111027,
+        "sunset": 1796140533
+      },
+      "timezone": 0,
+      "id": 2643743,
+      "name": "London",
+      "cod": 200
+    }
+  }
+}
