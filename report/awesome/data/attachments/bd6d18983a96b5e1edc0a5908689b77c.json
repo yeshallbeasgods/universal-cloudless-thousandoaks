@@ -1,0 +1,59 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/data/2.5/weather",
+    "params": {
+      "q": "Chicago",
+      "units": "imperial",
+      "appid": "***"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "coord": {
+        "lon": -87.65,
+        "lat": 41.85
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 48.69,
+        "feels_like": 44.69,
+        "temp_min": 46.56,
+        "temp_max": 50.16,
+        "pressure": 1016,
+        "humidity": 92,
+        "sea_level": 1016,
+        "grnd_level": 994
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 9.22,
+        "deg": 200
+      },
+      "clouds": {
+        "all": 100
+      },
+      "dt": 1796304359,
+      "sys": {
+        "type": 2,
+        "id": 2135977,
+        "country": "US",
+        "sunrise": 1796302852,
+        "sunset": 1796336422
+      },
+      "timezone": -21600,
+      "id": 4887398,
+      "name": "Chicago",
+      "cod": 200
+    }
+  }
+}
