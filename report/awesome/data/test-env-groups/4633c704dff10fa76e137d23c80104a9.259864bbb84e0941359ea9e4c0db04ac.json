@@ -1,1 +1,1 @@
-{"id":"4633c704dff10fa76e137d23c80104a9.259864bbb84e0941359ea9e4c0db04ac","fullName":"api/openweather.spec.ts › OpenWeather errors › returns 401 for an invalid key","name":"returns 401 for an invalid key","status":"passed","testResultsByEnv":{"default":"62e98c04ebca091a137257f99f03c758"}}
+{"id":"4633c704dff10fa76e137d23c80104a9.259864bbb84e0941359ea9e4c0db04ac","fullName":"api/openweather.spec.ts › OpenWeather errors › returns 401 for an invalid key","name":"returns 401 for an invalid key","status":"passed","testResultsByEnv":{"default":"54b670629973c12b09542577ed93e6ba"}}
