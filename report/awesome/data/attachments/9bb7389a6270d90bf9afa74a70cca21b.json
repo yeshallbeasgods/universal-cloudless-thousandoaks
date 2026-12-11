@@ -1,0 +1,59 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/data/2.5/weather",
+    "params": {
+      "q": "Sydney",
+      "units": "imperial",
+      "appid": "***"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "coord": {
+        "lon": 151.2073,
+        "lat": -33.8679
+      },
+      "weather": [
+        {
+          "id": 803,
+          "main": "Clouds",
+          "description": "broken clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 84.31,
+        "feels_like": 87.49,
+        "temp_min": 79.23,
+        "temp_max": 87.3,
+        "pressure": 1011,
+        "humidity": 58,
+        "sea_level": 1011,
+        "grnd_level": 1006
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 21.85,
+        "deg": 60
+      },
+      "clouds": {
+        "all": 51
+      },
+      "dt": 1796963268,
+      "sys": {
+        "type": 2,
+        "id": 2010638,
+        "country": "AU",
+        "sunrise": 1796927860,
+        "sunset": 1796979532
+      },
+      "timezone": 39600,
+      "id": 2147714,
+      "name": "Sydney",
+      "cod": 200
+    }
+  }
+}
