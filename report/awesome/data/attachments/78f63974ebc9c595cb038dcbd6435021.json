@@ -1,0 +1,60 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/data/2.5/weather",
+    "params": {
+      "q": "London",
+      "units": "imperial",
+      "appid": "***"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "coord": {
+        "lon": -0.1257,
+        "lat": 51.5085
+      },
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01n"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 47.98,
+        "feels_like": 45.25,
+        "temp_min": 45.91,
+        "temp_max": 49.24,
+        "pressure": 992,
+        "humidity": 88,
+        "sea_level": 992,
+        "grnd_level": 989
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 6.04,
+        "deg": 201,
+        "gust": 10.07
+      },
+      "clouds": {
+        "all": 4
+      },
+      "dt": 1797611902,
+      "sys": {
+        "type": 2,
+        "id": 2075535,
+        "country": "GB",
+        "sunrise": 1797580917,
+        "sunset": 1797609128
+      },
+      "timezone": 0,
+      "id": 2643743,
+      "name": "London",
+      "cod": 200
+    }
+  }
+}
