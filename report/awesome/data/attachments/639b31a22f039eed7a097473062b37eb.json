@@ -1,0 +1,62 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/data/2.5/weather",
+    "params": {
+      "q": "Tokyo",
+      "units": "imperial",
+      "appid": "***"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "coord": {
+        "lon": 139.6917,
+        "lat": 35.6895
+      },
+      "weather": [
+        {
+          "id": 502,
+          "main": "Rain",
+          "description": "heavy intensity rain",
+          "icon": "10n"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 43.05,
+        "feels_like": 35.76,
+        "temp_min": 40.78,
+        "temp_max": 44.22,
+        "pressure": 1019,
+        "humidity": 92,
+        "sea_level": 1019,
+        "grnd_level": 1016
+      },
+      "visibility": 7000,
+      "wind": {
+        "speed": 14.97,
+        "deg": 330
+      },
+      "rain": {
+        "1h": 6.48
+      },
+      "clouds": {
+        "all": 75
+      },
+      "dt": 1798048583,
+      "sys": {
+        "type": 2,
+        "id": 268395,
+        "country": "JP",
+        "sunrise": 1798062499,
+        "sunset": 1798097556
+      },
+      "timezone": 32400,
+      "id": 1850144,
+      "name": "Tokyo",
+      "cod": 200
+    }
+  }
+}
