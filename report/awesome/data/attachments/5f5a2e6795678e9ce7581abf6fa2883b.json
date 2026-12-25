@@ -1,0 +1,59 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/data/2.5/weather",
+    "params": {
+      "q": "London",
+      "units": "imperial",
+      "appid": "***"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "coord": {
+        "lon": -0.1257,
+        "lat": 51.5085
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04n"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 54.48,
+        "feels_like": 53.82,
+        "temp_min": 53.51,
+        "temp_max": 55.51,
+        "pressure": 1027,
+        "humidity": 89,
+        "sea_level": 1027,
+        "grnd_level": 1025
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 6.91,
+        "deg": 240
+      },
+      "clouds": {
+        "all": 100
+      },
+      "dt": 1798220717,
+      "sys": {
+        "type": 2,
+        "id": 2075535,
+        "country": "GB",
+        "sunrise": 1798185924,
+        "sunset": 1798214124
+      },
+      "timezone": 0,
+      "id": 2643743,
+      "name": "London",
+      "cod": 200
+    }
+  }
+}

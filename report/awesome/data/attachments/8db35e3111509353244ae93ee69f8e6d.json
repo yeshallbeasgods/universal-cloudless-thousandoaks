@@ -1,0 +1,59 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/data/2.5/weather",
+    "params": {
+      "q": "Andalusia",
+      "units": "imperial",
+      "appid": "***"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "coord": {
+        "lon": -86.4833,
+        "lat": 31.3085
+      },
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 44.56,
+        "feels_like": 40.12,
+        "temp_min": 44.55,
+        "temp_max": 46.71,
+        "pressure": 1031,
+        "humidity": 33,
+        "sea_level": 1031,
+        "grnd_level": 1021
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 8.05,
+        "deg": 280
+      },
+      "clouds": {
+        "all": 0
+      },
+      "dt": 1798220981,
+      "sys": {
+        "type": 1,
+        "id": 3078,
+        "country": "US",
+        "sunrise": 1798202555,
+        "sunset": 1798238958
+      },
+      "timezone": -21600,
+      "id": 4830099,
+      "name": "Andalusia",
+      "cod": 200
+    }
+  }
+}
